@@ -53,15 +53,15 @@ text
 │                                                                 │
 └─────────────────────────────────────────────────────────────────┘
 What Each Role Can Do
-Action	Patient	Doctor	Lab Tech	Admin
+Action	              Patient Doctor Lab Tech	Admin
 View lab results	✅	✅	✅	✅
-Download PDF	✅	✅	✅	✅
+Download PDF	        ✅	✅	✅	✅
 Enter lab results	❌	❌	✅	❌
 Add medical notes	❌	✅	❌	❌
 View all patients	❌	✅	❌	✅
 Book appointments	✅	❌	❌	❌
-Manage users	❌	❌	❌	✅
-Dark mode	✅	✅	✅	✅
+Manage users	        ❌	❌	❌	✅
+Dark mode	        ✅	✅	✅	✅
 🚀 How to Access the System
 Step 1: Start the Server
 bash
